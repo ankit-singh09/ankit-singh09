@@ -1,16 +1,28 @@
-## Hi there 👋
+Hi, I'm Ankit Singh 👋
+Data Analytics & AI/ML Student
 
-<!--
-**ankit-singh09/ankit-singh09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a B.Tech student specializing in Artificial Intelligence and Machine Learning with a strong interest in Data Analytics, Business Intelligence, and Data Visualization.
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Technical Skills
+Python
+SQL
+Excel
+Power BI
+Tableau
+Pandas
+NumPy
+Statistics
+Machine Learning
+Featured Projects
+Customer Churn Analysis
+Data Cleaning & EDA
+Predictive Modeling
+Business Insights
+Currently Learning
+Advanced SQL
+Power BI
+Data Storytelling
+Machine Learning
+Connect With Me
+LinkedIn: Your LinkedIn URL
+Email: Your Email
